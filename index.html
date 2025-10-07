@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual Book Anak - Flipbook</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Lapisan lembut -->
+  <div class="overlay"></div>
+
+  <!-- ================= HALAMAN PEMBUKA ================= -->
+  <div class="welcome-screen" id="welcomeScreen">
+    <div class="welcome-content">
+      <h1>📖 Manual Book 📖</h1>
+      <p>Perancangan website Monotoring stok chimical fast moving dengan notifikasi dan arsip pr</p>
+
+      <div class="menu-buttons">
+        <a href="download.html" class="btn">📦 Halaman Download</a>
+        <button id="openBook" class="btn">📘 Buka Buku</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HALAMAN FLIPBOOK ================= -->
+  <div class="book-container" id="bookContainer" style="display: none;">
+    <div id="flipbook">
+      <div class="page"><img src="images/page1.png" alt="Halaman 1" /></div>
+      <div class="page"><img src="images/page2.png" alt="Halaman 2" /></div>
+      <div class="page"><img src="images/page3.png" alt="Halaman 3" /></div>
+      <div class="page"><img src="images/page4.png" alt="Halaman 4" /></div>
+    </div>
+
+    <div class="intro-text" id="introText">
+      Selamat datang di panduan digital interaktif <b>Procurement RU III Inventory Control</b>.<br><br>
+      Buku ini membantu Anda memahami fitur dan alur sistem secara praktis.  
+      Klik tombol <b>“Berikutnya”</b> untuk mulai menjelajahi isi buku!
+    </div>
+
+    <!-- Tombol navigasi sejajar -->
+    <div class="controls">
+      <button id="prevPage">← Sebelumnya</button>
+      <button id="backToMenu" class="home-btn">🏠</button>
+      <button id="nextPage">Berikutnya →</button>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="lib/turn.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
